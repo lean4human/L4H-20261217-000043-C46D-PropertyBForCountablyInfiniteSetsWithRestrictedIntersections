@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000043-C46D-PropertyBForCountablyInfiniteSetsWithRestrictedIntersections",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2f5d87c03bd656c91c62425699b0f4557eda3013122476b06cadaa73936ecc64",
+      "source": {
+        "revision": "2e6d730e465ce025f6bcf9b41e81dfd1384b39bb",
+        "path": "README.md",
+        "sha256": "1daed151986c9c6b6701608ac5709968ef8875f2e7d903bc71232c9dfceaf6e2",
+        "authors": [
+          "Péter Komjáth"
+        ],
+        "locator": "Printed page 227, item 12, first question, ending “Is such a family necessarily two-chromatic?”",
+        "prior_credit": "Péter Komjáth posed the problem. Paul Erdős recorded it in the first question of item 12. Thomas F. Bloom transcribed the question as Erdős Problem 602. The Formal Conjectures Authors provided a Lean statement of the same problem."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $(A_i)_{i\\in I}$ be a family of countably infinite sets indexed by an arbitrary set $I$. Suppose that for every pair of distinct indices $i,j\\in I$, the intersection $A_i\\cap A_j$ is finite and has cardinality other than one. Does there always exist a colouring $c\\colon \\bigcup_{i\\in I} A_i\\to\\{0,1\\}$ such that every $A_i$ contains two elements with different colours?",
+          "title": "Property B for countably infinite sets with finite intersections of size other than one",
+          "value": "The formal statement specifies the full scope of this instance of Property B. It tests the existence of a single two-colouring on the union for families with arbitrary index cardinality, countably infinite members and the stated pairwise intersection condition."
+        },
+        "zh": {
+          "statement": "设 $(A_i)_{i\\in I}$ 是由任意集合 $I$ 索引的一族可数无限集。假设对每对不同的指标 $i,j\\in I$，交集 $A_i\\cap A_j$ 有限且基数不等于一。是否总存在染色 $c\\colon \\bigcup_{i\\in I} A_i\\to\\{0,1\\}$，使每个 $A_i$ 都包含两个颜色不同的元素？",
+          "title": "两两交集有限且大小不为一的可数无限集的性质 B",
+          "value": "形式化命题明确了这一性质 B 问题的范围。对指标集基数任意、成员均可数无限且满足所述交集条件的集族，它检验是否存在同一个并集二染色，使每个成员集都出现两种颜色。"
+        }
+      }
+    }
+  }
 }
